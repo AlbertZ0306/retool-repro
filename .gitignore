@@ -281,3 +281,14 @@ docs/content/en/experiments/*/
 # Local agent instructions
 /AGENTS.md
 /AGENT.md
+
+# ---- 本仓库补充 ----
+# 密钥与本地配置
+*.key
+.trio*
+# 训练日志中的本地缓存
+swanlog/
+experiments/*/swanlog/
+# 评测原始结果较大，只提交 results/ 下的 summary
+experiments/*/eval-results/
+runs/*/raw/

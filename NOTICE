@@ -1,0 +1,13 @@
+本仓库是对 ReTool 的个人复现，代码基于：
+
+  datawhalechina/agentic-rl-lab  commit c5279d3（2026-11-27）
+  https://github.com/datawhalechina/agentic-rl-lab
+  许可证：Apache License 2.0（见 LICENSE）
+
+导入的上游文件：experiments/retool/、experiments/opsd/00-datasets.py（只用于下载 AIME25）、pyproject.toml、uv.lock、.python-version、LICENSE、.gitignore。
+第一个提交为上游原样导入；之后对上游文件的所有改动都单独提交，并在下方列出。
+
+本仓库的改动（均不涉及训练算法）：
+- requirements-lock.txt、scripts/setup_env.sh：由 uv.lock 导出精确版本，用国内镜像安装。
+- scripts/env.sh：HuggingFace 走 hf-mirror。
+- .gitignore：补充密钥、日志与评测原始结果的忽略规则。
