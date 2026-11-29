@@ -12,3 +12,4 @@
 - scripts/env.sh：HuggingFace 走 hf-mirror。
 - .gitignore：补充密钥、日志与评测原始结果的忽略规则。
 - experiments/retool/sandbox.py：沙箱子进程不继承密钥类环境变量（PYTRIO、HF_TOKEN 等），HOME 指向临时目录，避免模型生成的代码读到 PyTRIO 凭据。不影响代码执行结果。
+- scripts/launch.sh、smoke.sh、train.sh、eval.sh：按上游 start.md 的参数写死的启动脚本，后台运行并把日志、命令、git 版本记录到 runs/<run-name>/；SwanLab 改为 local 模式落盘。

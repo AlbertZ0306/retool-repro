@@ -292,3 +292,4 @@ experiments/*/swanlog/
 # 评测原始结果较大，只提交 results/ 下的 summary
 experiments/*/eval-results/
 runs/*/raw/
+runs/*/pid
