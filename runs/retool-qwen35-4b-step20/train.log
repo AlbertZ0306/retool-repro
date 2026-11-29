@@ -1,0 +1,182 @@
+2026-11-30 00:46:51,984 | WARNING | modelscope_hub.download | Cannot confirm the cached file is for revision: master
+2026-11-30 00:46:52.912 | ERROR    | swanlab.sdk.internal.pkg.safe:block:101 - 
+Error executing 'on_run_initialized' in callback 'SwanLabLocalCallbacker': 
+dispatcher:65 -> on_run_initialized:353 -> ImportError: Please install swanboard
+to use 'local' mode: pip install 'swanlab[dashboard]'
+swanlab: Tracking run with swanlab version 0.10.4
+swanlab: 💾 Run data saved at 
+<repo>/swanlog/run-20261130_004652-sl5xyuw7
+swanlab: 🌟 Run `swanlab watch <repo>/swanlog` to
+view SwanLab Experiment Dashboard
+Training:   0%|          | 0/20 [00:00<?, ?step/s]Training:   0%|          | 0/20 [00:00<?, ?step/s, phase=prepare sampler]Training:   0%|          | 0/20 [00:08<?, ?step/s, phase=rollout]        
+Step 1/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 1/20 rollout:   2%|▏         | 1/64 [00:18<19:02, 18.13s/trajectory][A
+Step 1/20 rollout:  52%|█████▏    | 33/64 [01:13<01:04,  2.07s/trajectory][A
+Step 1/20 rollout:  70%|███████   | 45/64 [01:29<00:34,  1.84s/trajectory][A
+Step 1/20 rollout:  78%|███████▊  | 50/64 [01:48<00:30,  2.16s/trajectory][A
+Step 1/20 rollout:  84%|████████▍ | 54/64 [02:11<00:27,  2.75s/trajectory][A
+                                                                          [ATraining:   0%|          | 0/20 [02:20<?, ?step/s, phase=build datums]Training:   0%|          | 0/20 [02:20<?, ?step/s, phase=backward]    2026-11-30 00:49:21,419 | WARNING | modelscope_hub.download | Cannot confirm the cached file is for revision: master
+Training:   0%|          | 0/20 [02:33<?, ?step/s, phase=optimizer]Training:   5%|▌         | 1/20 [02:34<48:51, 154.27s/step, phase=optimizer]Training:   5%|▌         | 1/20 [02:34<48:51, 154.27s/step, loss_mean=0.0081, reward=-0.625, step_s=154.3]                                                                                                          step=1/20 step_time=154.3s loss_mean=0.0081 reward=-0.625 correct=0.188 code_calls=1.22
+Training:   5%|▌         | 1/20 [02:34<48:51, 154.27s/step, loss_mean=0.0081, reward=-0.625, step_s=154.3]Training:   5%|▌         | 1/20 [02:34<48:51, 154.27s/step, phase=prepare sampler]                        Training:   5%|▌         | 1/20 [02:37<48:51, 154.27s/step, phase=rollout]        
+Step 2/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 2/20 rollout:   2%|▏         | 1/64 [00:20<21:16, 20.26s/trajectory][A
+Step 2/20 rollout:  45%|████▌     | 29/64 [00:59<01:05,  1.87s/trajectory][A
+Step 2/20 rollout:  70%|███████   | 45/64 [01:21<00:31,  1.65s/trajectory][A
+Step 2/20 rollout:  78%|███████▊  | 50/64 [01:40<00:28,  2.01s/trajectory][A
+Step 2/20 rollout:  86%|████████▌ | 55/64 [02:05<00:23,  2.56s/trajectory][A
+                                                                          [ATraining:   5%|▌         | 1/20 [04:43<48:51, 154.27s/step, phase=build datums]Training:   5%|▌         | 1/20 [04:43<48:51, 154.27s/step, phase=backward]    Training:   5%|▌         | 1/20 [04:56<48:51, 154.27s/step, phase=optimizer]Training:  10%|█         | 2/20 [04:57<44:16, 147.57s/step, phase=optimizer]Training:  10%|█         | 2/20 [04:57<44:16, 147.57s/step, loss_mean=0.0068, reward=-0.500, step_s=142.9]                                                                                                          step=2/20 step_time=142.9s loss_mean=0.0068 reward=-0.500 correct=0.250 code_calls=1.27
+Training:  10%|█         | 2/20 [04:57<44:16, 147.57s/step, loss_mean=0.0068, reward=-0.500, step_s=142.9]Training:  10%|█         | 2/20 [04:57<44:16, 147.57s/step, phase=prepare sampler]                        Training:  10%|█         | 2/20 [04:59<44:16, 147.57s/step, phase=rollout]        
+Step 3/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 3/20 rollout:   2%|▏         | 1/64 [00:20<21:28, 20.45s/trajectory][A
+Step 3/20 rollout:  56%|█████▋    | 36/64 [01:15<00:54,  1.95s/trajectory][A
+Step 3/20 rollout:  67%|██████▋   | 43/64 [02:09<01:06,  3.19s/trajectory][A
+Step 3/20 rollout:  70%|███████   | 45/64 [02:59<01:34,  5.00s/trajectory][A
+Step 3/20 rollout:  83%|████████▎ | 53/64 [03:09<00:41,  3.81s/trajectory][A
+                                                                          [ATraining:  10%|█         | 2/20 [08:09<44:16, 147.57s/step, phase=build datums]Training:  10%|█         | 2/20 [08:09<44:16, 147.57s/step, phase=backward]    Training:  10%|█         | 2/20 [08:23<44:16, 147.57s/step, phase=optimizer]Training:  15%|█▌        | 3/20 [08:26<49:47, 175.76s/step, phase=optimizer]Training:  15%|█▌        | 3/20 [08:26<49:47, 175.76s/step, loss_mean=0.0165, reward=-0.719, step_s=209.3]                                                                                                          step=3/20 step_time=209.3s loss_mean=0.0165 reward=-0.719 correct=0.141 code_calls=1.30
+Training:  15%|█▌        | 3/20 [08:26<49:47, 175.76s/step, loss_mean=0.0165, reward=-0.719, step_s=209.3]Training:  15%|█▌        | 3/20 [08:26<49:47, 175.76s/step, phase=prepare sampler]                        Training:  15%|█▌        | 3/20 [08:29<49:47, 175.76s/step, phase=rollout]        
+Step 4/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 4/20 rollout:   2%|▏         | 1/64 [00:20<21:23, 20.38s/trajectory][A
+Step 4/20 rollout:  42%|████▏     | 27/64 [01:10<01:29,  2.41s/trajectory][A
+Step 4/20 rollout:  58%|█████▊    | 37/64 [02:04<01:33,  3.45s/trajectory][A
+Step 4/20 rollout:  77%|███████▋  | 49/64 [02:22<00:40,  2.73s/trajectory][A
+Step 4/20 rollout:  84%|████████▍ | 54/64 [02:37<00:27,  2.78s/trajectory][A
+                                                                          [ATraining:  15%|█▌        | 3/20 [11:07<49:47, 175.76s/step, phase=build datums]Training:  15%|█▌        | 3/20 [11:07<49:47, 175.76s/step, phase=backward]    Training:  15%|█▌        | 3/20 [11:26<49:47, 175.76s/step, phase=optimizer]Training:  20%|██        | 4/20 [11:27<47:22, 177.68s/step, phase=optimizer]Training:  20%|██        | 4/20 [11:27<47:22, 177.68s/step, loss_mean=-0.0127, reward=-0.125, step_s=180.6]                                                                                                           step=4/20 step_time=180.6s loss_mean=-0.0127 reward=-0.125 correct=0.438 code_calls=1.45
+Training:  20%|██        | 4/20 [11:27<47:22, 177.68s/step, loss_mean=-0.0127, reward=-0.125, step_s=180.6]Training:  20%|██        | 4/20 [11:27<47:22, 177.68s/step, phase=prepare sampler]                         Training:  20%|██        | 4/20 [11:31<47:22, 177.68s/step, phase=rollout]        
+Step 5/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 5/20 rollout:   2%|▏         | 1/64 [00:24<26:06, 24.87s/trajectory][A
+Step 5/20 rollout:  39%|███▉      | 25/64 [01:20<01:55,  2.97s/trajectory][A
+Step 5/20 rollout:  53%|█████▎    | 34/64 [02:27<02:14,  4.48s/trajectory][A
+Step 5/20 rollout:  61%|██████    | 39/64 [02:51<01:53,  4.55s/trajectory][A
+Step 5/20 rollout:  72%|███████▏  | 46/64 [03:15<01:15,  4.22s/trajectory][A
+                                                                          [ATraining:  20%|██        | 4/20 [14:46<47:22, 177.68s/step, phase=build datums]Training:  20%|██        | 4/20 [14:46<47:22, 177.68s/step, phase=backward]    Training:  20%|██        | 4/20 [15:03<47:22, 177.68s/step, phase=optimizer]Training:  20%|██        | 4/20 [15:03<47:22, 177.68s/step, phase=checkpoint]Saved state: trio://run_0oesc2266gd2/weights/retool-qwen35-4b-step20-step-5-state
+Saved sampler weights: trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-step-5-weights
+Training:  25%|██▌       | 5/20 [15:16<49:07, 196.49s/step, phase=checkpoint]Training:  25%|██▌       | 5/20 [15:16<49:07, 196.49s/step, loss_mean=0.0153, reward=-0.438, step_s=229.9]                                                                                                          step=5/20 step_time=229.9s loss_mean=0.0153 reward=-0.438 correct=0.281 code_calls=1.81
+Training:  25%|██▌       | 5/20 [15:16<49:07, 196.49s/step, loss_mean=0.0153, reward=-0.438, step_s=229.9]Training:  25%|██▌       | 5/20 [15:16<49:07, 196.49s/step, phase=prepare sampler]                        Training:  25%|██▌       | 5/20 [15:19<49:07, 196.49s/step, phase=rollout]        
+Step 6/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 6/20 rollout:   2%|▏         | 1/64 [00:26<27:44, 26.41s/trajectory][A
+Step 6/20 rollout:  14%|█▍        | 9/64 [01:21<07:45,  8.47s/trajectory][A
+Step 6/20 rollout:  31%|███▏      | 20/64 [02:21<04:46,  6.51s/trajectory][A
+Step 6/20 rollout:  45%|████▌     | 29/64 [02:56<03:09,  5.42s/trajectory][A
+Step 6/20 rollout:  50%|█████     | 32/64 [03:33<03:30,  6.59s/trajectory][A
+                                                                          [ATraining:  25%|██▌       | 5/20 [18:53<49:07, 196.49s/step, phase=build datums]Training:  25%|██▌       | 5/20 [18:53<49:07, 196.49s/step, phase=backward]    Training:  25%|██▌       | 5/20 [19:14<49:07, 196.49s/step, phase=optimizer]Training:  30%|███       | 6/20 [19:14<49:07, 210.56s/step, phase=optimizer]Training:  30%|███       | 6/20 [19:14<49:07, 210.56s/step, loss_mean=0.0269, reward=-0.406, step_s=237.9]                                                                                                          step=6/20 step_time=237.9s loss_mean=0.0269 reward=-0.406 correct=0.297 code_calls=2.66
+Training:  30%|███       | 6/20 [19:14<49:07, 210.56s/step, loss_mean=0.0269, reward=-0.406, step_s=237.9]Training:  30%|███       | 6/20 [19:14<49:07, 210.56s/step, phase=prepare sampler]                        Training:  30%|███       | 6/20 [19:17<49:07, 210.56s/step, phase=rollout]        
+Step 7/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 7/20 rollout:   2%|▏         | 1/64 [00:23<25:03, 23.86s/trajectory][A
+Step 7/20 rollout:  19%|█▉        | 12/64 [01:40<06:55,  7.98s/trajectory][A
+Step 7/20 rollout:  52%|█████▏    | 33/64 [02:10<01:41,  3.28s/trajectory][A
+Step 7/20 rollout:  69%|██████▉   | 44/64 [02:29<00:54,  2.71s/trajectory][A
+Step 7/20 rollout:  83%|████████▎ | 53/64 [02:44<00:26,  2.43s/trajectory][A
+                                                                          [ATraining:  30%|███       | 6/20 [22:02<49:07, 210.56s/step, phase=build datums]Training:  30%|███       | 6/20 [22:02<49:07, 210.56s/step, phase=backward]    Training:  30%|███       | 6/20 [22:16<49:07, 210.56s/step, phase=optimizer]Training:  35%|███▌      | 7/20 [22:17<43:37, 201.35s/step, phase=optimizer]Training:  35%|███▌      | 7/20 [22:17<43:37, 201.35s/step, loss_mean=0.0128, reward=-0.031, step_s=182.4]                                                                                                          step=7/20 step_time=182.4s loss_mean=0.0128 reward=-0.031 correct=0.484 code_calls=1.84
+Training:  35%|███▌      | 7/20 [22:17<43:37, 201.35s/step, loss_mean=0.0128, reward=-0.031, step_s=182.4]Training:  35%|███▌      | 7/20 [22:17<43:37, 201.35s/step, phase=prepare sampler]                        Training:  35%|███▌      | 7/20 [22:20<43:37, 201.35s/step, phase=rollout]        
+Step 8/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 8/20 rollout:   2%|▏         | 1/64 [00:20<21:46, 20.74s/trajectory][A
+Step 8/20 rollout:  28%|██▊       | 18/64 [01:26<03:29,  4.56s/trajectory][A
+Step 8/20 rollout:  48%|████▊     | 31/64 [02:21<02:23,  4.36s/trajectory][A
+Step 8/20 rollout:  62%|██████▎   | 40/64 [03:12<01:55,  4.80s/trajectory][A
+Step 8/20 rollout:  69%|██████▉   | 44/64 [03:36<01:40,  5.01s/trajectory][A
+                                                                          [ATraining:  35%|███▌      | 7/20 [25:56<43:37, 201.35s/step, phase=build datums]Training:  35%|███▌      | 7/20 [25:56<43:37, 201.35s/step, phase=backward]    Training:  35%|███▌      | 7/20 [26:25<43:37, 201.35s/step, phase=optimizer]Training:  40%|████      | 8/20 [26:25<43:17, 216.44s/step, phase=optimizer]Training:  40%|████      | 8/20 [26:25<43:17, 216.44s/step, loss_mean=0.0094, reward=-0.250, step_s=248.8]                                                                                                          step=8/20 step_time=248.8s loss_mean=0.0094 reward=-0.250 correct=0.375 code_calls=1.98
+Training:  40%|████      | 8/20 [26:25<43:17, 216.44s/step, loss_mean=0.0094, reward=-0.250, step_s=248.8]Training:  40%|████      | 8/20 [26:25<43:17, 216.44s/step, phase=prepare sampler]                        Training:  40%|████      | 8/20 [26:28<43:17, 216.44s/step, phase=rollout]        
+Step 9/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 9/20 rollout:   2%|▏         | 1/64 [00:17<18:21, 17.48s/trajectory][A
+Step 9/20 rollout:  34%|███▍      | 22/64 [01:24<02:33,  3.66s/trajectory][A
+Step 9/20 rollout:  58%|█████▊    | 37/64 [02:08<01:28,  3.28s/trajectory][A
+Step 9/20 rollout:  67%|██████▋   | 43/64 [02:22<01:05,  3.10s/trajectory][A
+Step 9/20 rollout:  77%|███████▋  | 49/64 [03:07<01:02,  4.16s/trajectory][A
+                                                                          [ATraining:  40%|████      | 8/20 [29:36<43:17, 216.44s/step, phase=build datums]Training:  40%|████      | 8/20 [29:36<43:17, 216.44s/step, phase=backward]    Training:  40%|████      | 8/20 [29:55<43:17, 216.44s/step, phase=optimizer]Training:  45%|████▌     | 9/20 [29:55<39:17, 214.35s/step, phase=optimizer]Training:  45%|████▌     | 9/20 [29:55<39:17, 214.35s/step, loss_mean=0.0039, reward=-0.250, step_s=209.7]                                                                                                          step=9/20 step_time=209.7s loss_mean=0.0039 reward=-0.250 correct=0.375 code_calls=1.70
+Training:  45%|████▌     | 9/20 [29:55<39:17, 214.35s/step, loss_mean=0.0039, reward=-0.250, step_s=209.7]Training:  45%|████▌     | 9/20 [29:55<39:17, 214.35s/step, phase=prepare sampler]                        Training:  45%|████▌     | 9/20 [29:59<39:17, 214.35s/step, phase=rollout]        
+Step 10/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 10/20 rollout:   2%|▏         | 1/64 [00:26<28:11, 26.85s/trajectory][A
+Step 10/20 rollout:  20%|██        | 13/64 [01:07<04:00,  4.71s/trajectory][A
+Step 10/20 rollout:  45%|████▌     | 29/64 [01:48<01:55,  3.30s/trajectory][A
+Step 10/20 rollout:  62%|██████▎   | 40/64 [02:42<01:34,  3.92s/trajectory][A
+Step 10/20 rollout:  66%|██████▌   | 42/64 [03:32<02:09,  5.88s/trajectory][A
+                                                                           [ATraining:  45%|████▌     | 9/20 [33:32<39:17, 214.35s/step, phase=build datums]Training:  45%|████▌     | 9/20 [33:32<39:17, 214.35s/step, phase=backward]    Training:  45%|████▌     | 9/20 [33:49<39:17, 214.35s/step, phase=optimizer]Training:  45%|████▌     | 9/20 [33:50<39:17, 214.35s/step, phase=checkpoint]Saved state: trio://run_0oesc2266gd2/weights/retool-qwen35-4b-step20-step-10-state
+Saved sampler weights: trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-step-10-weights
+Training:  50%|█████     | 10/20 [33:55<37:02, 222.23s/step, phase=checkpoint]Training:  50%|█████     | 10/20 [33:55<37:02, 222.23s/step, loss_mean=-0.0072, reward=-0.156, step_s=239.9]                                                                                                            step=10/20 step_time=239.9s loss_mean=-0.0072 reward=-0.156 correct=0.422 code_calls=2.12
+Training:  50%|█████     | 10/20 [33:55<37:02, 222.23s/step, loss_mean=-0.0072, reward=-0.156, step_s=239.9]Training:  50%|█████     | 10/20 [33:55<37:02, 222.23s/step, phase=prepare sampler]                         Training:  50%|█████     | 10/20 [33:58<37:02, 222.23s/step, phase=rollout]        
+Step 11/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 11/20 rollout:   2%|▏         | 1/64 [00:24<25:52, 24.65s/trajectory][A
+Step 11/20 rollout:  38%|███▊      | 24/64 [01:09<01:44,  2.60s/trajectory][A
+Step 11/20 rollout:  81%|████████▏ | 52/64 [01:31<00:17,  1.46s/trajectory][A
+Step 11/20 rollout:  88%|████████▊ | 56/64 [02:43<00:26,  3.35s/trajectory][A
+                                                                           [ATraining:  50%|█████     | 10/20 [36:42<37:02, 222.23s/step, phase=build datums]Training:  50%|█████     | 10/20 [36:42<37:02, 222.23s/step, phase=backward]    Training:  50%|█████     | 10/20 [36:45<37:02, 222.23s/step, phase=optimizer]Training:  55%|█████▌    | 11/20 [36:46<30:58, 206.46s/step, phase=optimizer]Training:  55%|█████▌    | 11/20 [36:46<30:58, 206.46s/step, loss_mean=0.0180, reward=-0.094, step_s=170.7]                                                                                                           step=11/20 step_time=170.7s loss_mean=0.0180 reward=-0.094 correct=0.453 code_calls=1.12
+Training:  55%|█████▌    | 11/20 [36:46<30:58, 206.46s/step, loss_mean=0.0180, reward=-0.094, step_s=170.7]Training:  55%|█████▌    | 11/20 [36:46<30:58, 206.46s/step, phase=prepare sampler]                        Training:  55%|█████▌    | 11/20 [36:48<30:58, 206.46s/step, phase=rollout]        
+Step 12/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 12/20 rollout:   2%|▏         | 1/64 [00:22<23:58, 22.83s/trajectory][A
+Step 12/20 rollout:  42%|████▏     | 27/64 [01:33<02:00,  3.26s/trajectory][A
+Step 12/20 rollout:  58%|█████▊    | 37/64 [02:35<01:54,  4.25s/trajectory][A
+Step 12/20 rollout:  72%|███████▏  | 46/64 [03:27<01:25,  4.74s/trajectory][A
+Step 12/20 rollout:  75%|███████▌  | 48/64 [03:59<01:31,  5.73s/trajectory][A
+                                                                           [ATraining:  55%|█████▌    | 11/20 [40:47<30:58, 206.46s/step, phase=build datums]Training:  55%|█████▌    | 11/20 [40:47<30:58, 206.46s/step, phase=backward]    Training:  55%|█████▌    | 11/20 [40:58<30:58, 206.46s/step, phase=optimizer]Training:  60%|██████    | 12/20 [40:58<29:23, 220.46s/step, phase=optimizer]Training:  60%|██████    | 12/20 [40:58<29:23, 220.46s/step, loss_mean=0.0125, reward=-0.562, step_s=252.5]                                                                                                           step=12/20 step_time=252.5s loss_mean=0.0125 reward=-0.562 correct=0.219 code_calls=1.59
+Training:  60%|██████    | 12/20 [40:58<29:23, 220.46s/step, loss_mean=0.0125, reward=-0.562, step_s=252.5]Training:  60%|██████    | 12/20 [40:58<29:23, 220.46s/step, phase=prepare sampler]                        Training:  60%|██████    | 12/20 [41:01<29:23, 220.46s/step, phase=rollout]        
+Step 13/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 13/20 rollout:   2%|▏         | 1/64 [00:17<18:46, 17.89s/trajectory][A
+Step 13/20 rollout:  19%|█▉        | 12/64 [01:18<05:25,  6.27s/trajectory][A
+Step 13/20 rollout:  50%|█████     | 32/64 [02:14<02:01,  3.79s/trajectory][A
+Step 13/20 rollout:  62%|██████▎   | 40/64 [02:38<01:25,  3.58s/trajectory][A
+Step 13/20 rollout:  73%|███████▎  | 47/64 [03:28<01:16,  4.51s/trajectory][A
+                                                                           [ATraining:  60%|██████    | 12/20 [44:30<29:23, 220.46s/step, phase=build datums]Training:  60%|██████    | 12/20 [44:30<29:23, 220.46s/step, phase=backward]    Training:  60%|██████    | 12/20 [44:49<29:23, 220.46s/step, phase=optimizer]Training:  65%|██████▌   | 13/20 [44:49<26:05, 223.68s/step, phase=optimizer]Training:  65%|██████▌   | 13/20 [44:49<26:05, 223.68s/step, loss_mean=0.0298, reward=-0.125, step_s=231.1]                                                                                                           step=13/20 step_time=231.1s loss_mean=0.0298 reward=-0.125 correct=0.438 code_calls=2.02
+Training:  65%|██████▌   | 13/20 [44:49<26:05, 223.68s/step, loss_mean=0.0298, reward=-0.125, step_s=231.1]Training:  65%|██████▌   | 13/20 [44:49<26:05, 223.68s/step, phase=prepare sampler]                        Training:  65%|██████▌   | 13/20 [44:52<26:05, 223.68s/step, phase=rollout]        
+Step 14/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 14/20 rollout:   2%|▏         | 1/64 [00:46<48:23, 46.09s/trajectory][A
+Step 14/20 rollout:  64%|██████▍   | 41/64 [01:04<00:28,  1.25s/trajectory][A
+Step 14/20 rollout:  84%|████████▍ | 54/64 [01:37<00:16,  1.66s/trajectory][A
+Step 14/20 rollout:  94%|█████████▍| 60/64 [02:00<00:08,  2.03s/trajectory][A
+                                                                           [ATraining:  65%|██████▌   | 13/20 [46:52<26:05, 223.68s/step, phase=build datums]Training:  65%|██████▌   | 13/20 [46:53<26:05, 223.68s/step, phase=backward]    Training:  65%|██████▌   | 13/20 [47:06<26:05, 223.68s/step, phase=optimizer]Training:  70%|███████   | 14/20 [47:07<19:46, 197.73s/step, phase=optimizer]Training:  70%|███████   | 14/20 [47:07<19:46, 197.73s/step, loss_mean=0.0246, reward=0.719, step_s=137.8]                                                                                                          step=14/20 step_time=137.8s loss_mean=0.0246 reward=0.719 correct=0.859 code_calls=1.62
+Training:  70%|███████   | 14/20 [47:07<19:46, 197.73s/step, loss_mean=0.0246, reward=0.719, step_s=137.8]Training:  70%|███████   | 14/20 [47:07<19:46, 197.73s/step, phase=prepare sampler]                       Training:  70%|███████   | 14/20 [47:10<19:46, 197.73s/step, phase=rollout]        
+Step 15/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 15/20 rollout:   2%|▏         | 1/64 [00:16<17:46, 16.93s/trajectory][A
+Step 15/20 rollout:  22%|██▏       | 14/64 [01:21<04:39,  5.58s/trajectory][A
+Step 15/20 rollout:  61%|██████    | 39/64 [02:12<01:15,  3.01s/trajectory][A
+Step 15/20 rollout:  77%|███████▋  | 49/64 [03:01<00:53,  3.56s/trajectory][A
+Step 15/20 rollout:  83%|████████▎ | 53/64 [03:33<00:46,  4.21s/trajectory][A
+                                                                           [ATraining:  70%|███████   | 14/20 [50:43<19:46, 197.73s/step, phase=build datums]Training:  70%|███████   | 14/20 [50:44<19:46, 197.73s/step, phase=backward]    Training:  70%|███████   | 14/20 [50:57<19:46, 197.73s/step, phase=optimizer]Training:  70%|███████   | 14/20 [50:57<19:46, 197.73s/step, phase=checkpoint]Saved state: trio://run_0oesc2266gd2/weights/retool-qwen35-4b-step20-step-15-state
+Saved sampler weights: trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-step-15-weights
+Training:  75%|███████▌  | 15/20 [51:05<17:29, 209.86s/step, phase=checkpoint]Training:  75%|███████▌  | 15/20 [51:05<17:29, 209.86s/step, loss_mean=0.0155, reward=-0.188, step_s=238.0]                                                                                                           step=15/20 step_time=238.0s loss_mean=0.0155 reward=-0.188 correct=0.406 code_calls=1.64
+Training:  75%|███████▌  | 15/20 [51:05<17:29, 209.86s/step, loss_mean=0.0155, reward=-0.188, step_s=238.0]Training:  75%|███████▌  | 15/20 [51:05<17:29, 209.86s/step, phase=prepare sampler]                        Training:  75%|███████▌  | 15/20 [51:08<17:29, 209.86s/step, phase=rollout]        
+Step 16/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 16/20 rollout:   2%|▏         | 1/64 [00:18<19:20, 18.42s/trajectory][A
+Step 16/20 rollout:  23%|██▎       | 15/64 [00:58<02:57,  3.61s/trajectory][A
+Step 16/20 rollout:  58%|█████▊    | 37/64 [01:33<00:59,  2.22s/trajectory][A
+Step 16/20 rollout:  67%|██████▋   | 43/64 [02:25<01:15,  3.59s/trajectory][A
+Step 16/20 rollout:  77%|███████▋  | 49/64 [02:51<00:56,  3.77s/trajectory][A
+                                                                           [ATraining:  75%|███████▌  | 15/20 [54:00<17:29, 209.86s/step, phase=build datums]Training:  75%|███████▌  | 15/20 [54:00<17:29, 209.86s/step, phase=backward]    Training:  75%|███████▌  | 15/20 [54:20<17:29, 209.86s/step, phase=optimizer]Training:  80%|████████  | 16/20 [54:21<13:42, 205.68s/step, phase=optimizer]Training:  80%|████████  | 16/20 [54:21<13:42, 205.68s/step, loss_mean=0.0164, reward=-0.094, step_s=196.0]                                                                                                           step=16/20 step_time=196.0s loss_mean=0.0164 reward=-0.094 correct=0.453 code_calls=1.81
+Training:  80%|████████  | 16/20 [54:21<13:42, 205.68s/step, loss_mean=0.0164, reward=-0.094, step_s=196.0]Training:  80%|████████  | 16/20 [54:21<13:42, 205.68s/step, phase=prepare sampler]                        Training:  80%|████████  | 16/20 [54:24<13:42, 205.68s/step, phase=rollout]        
+Step 17/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 17/20 rollout:   2%|▏         | 1/64 [00:16<17:29, 16.66s/trajectory][A
+Step 17/20 rollout:  14%|█▍        | 9/64 [01:32<09:11, 10.03s/trajectory][A
+Step 17/20 rollout:  62%|██████▎   | 40/64 [02:24<01:13,  3.06s/trajectory][A
+Step 17/20 rollout:  78%|███████▊  | 50/64 [02:44<00:38,  2.77s/trajectory][A
+Step 17/20 rollout:  88%|████████▊ | 56/64 [03:33<00:30,  3.79s/trajectory][A
+                                                                           [ATraining:  80%|████████  | 16/20 [57:57<13:42, 205.68s/step, phase=build datums]Training:  80%|████████  | 16/20 [57:58<13:42, 205.68s/step, phase=backward]    Training:  80%|████████  | 16/20 [58:09<13:42, 205.68s/step, phase=optimizer]Training:  85%|████████▌ | 17/20 [58:10<10:38, 212.69s/step, phase=optimizer]Training:  85%|████████▌ | 17/20 [58:10<10:38, 212.69s/step, loss_mean=0.0100, reward=0.156, step_s=229.0]                                                                                                          step=17/20 step_time=229.0s loss_mean=0.0100 reward=0.156 correct=0.578 code_calls=1.64
+Training:  85%|████████▌ | 17/20 [58:10<10:38, 212.69s/step, loss_mean=0.0100, reward=0.156, step_s=229.0]Training:  85%|████████▌ | 17/20 [58:10<10:38, 212.69s/step, phase=prepare sampler]                       Training:  85%|████████▌ | 17/20 [58:13<10:38, 212.69s/step, phase=rollout]        
+Step 18/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 18/20 rollout:   2%|▏         | 1/64 [00:21<22:12, 21.15s/trajectory][A
+Step 18/20 rollout:  17%|█▋        | 11/64 [01:10<05:17,  6.00s/trajectory][A
+Step 18/20 rollout:  55%|█████▍    | 35/64 [02:02<01:29,  3.08s/trajectory][A
+Step 18/20 rollout:  69%|██████▉   | 44/64 [02:22<00:56,  2.84s/trajectory][A
+Step 18/20 rollout:  77%|███████▋  | 49/64 [03:06<00:58,  3.92s/trajectory][A
+                                                                           [ATraining:  85%|████████▌ | 17/20 [1:01:20<10:38, 212.69s/step, phase=build datums]Training:  85%|████████▌ | 17/20 [1:01:20<10:38, 212.69s/step, phase=backward]    Training:  85%|████████▌ | 17/20 [1:01:32<10:38, 212.69s/step, phase=optimizer]Training:  90%|█████████ | 18/20 [1:01:33<06:59, 209.80s/step, phase=optimizer]Training:  90%|█████████ | 18/20 [1:01:33<06:59, 209.80s/step, loss_mean=0.0269, reward=-0.281, step_s=203.1]                                                                                                             step=18/20 step_time=203.1s loss_mean=0.0269 reward=-0.281 correct=0.359 code_calls=1.89
+Training:  90%|█████████ | 18/20 [1:01:33<06:59, 209.80s/step, loss_mean=0.0269, reward=-0.281, step_s=203.1]Training:  90%|█████████ | 18/20 [1:01:33<06:59, 209.80s/step, phase=prepare sampler]                        Training:  90%|█████████ | 18/20 [1:01:36<06:59, 209.80s/step, phase=rollout]        
+Step 19/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 19/20 rollout:   2%|▏         | 1/64 [00:22<23:37, 22.49s/trajectory][A
+Step 19/20 rollout:   3%|▎         | 2/64 [01:33<52:28, 50.79s/trajectory][A
+Step 19/20 rollout:  52%|█████▏    | 33/64 [02:29<01:52,  3.64s/trajectory][A
+Step 19/20 rollout:  64%|██████▍   | 41/64 [03:18<01:38,  4.27s/trajectory][A
+Step 19/20 rollout:  77%|███████▋  | 49/64 [04:02<01:09,  4.62s/trajectory][A
+                                                                           [ATraining:  90%|█████████ | 18/20 [1:05:39<06:59, 209.80s/step, phase=build datums]Training:  90%|█████████ | 18/20 [1:05:39<06:59, 209.80s/step, phase=backward]    Training:  90%|█████████ | 18/20 [1:06:01<06:59, 209.80s/step, phase=optimizer]Training:  95%|█████████▌| 19/20 [1:06:02<03:47, 227.51s/step, phase=optimizer]Training:  95%|█████████▌| 19/20 [1:06:02<03:47, 227.51s/step, loss_mean=0.0102, reward=0.125, step_s=268.8]                                                                                                            step=19/20 step_time=268.8s loss_mean=0.0102 reward=0.125 correct=0.562 code_calls=2.11
+Training:  95%|█████████▌| 19/20 [1:06:02<03:47, 227.51s/step, loss_mean=0.0102, reward=0.125, step_s=268.8]Training:  95%|█████████▌| 19/20 [1:06:02<03:47, 227.51s/step, phase=prepare sampler]                       Training:  95%|█████████▌| 19/20 [1:06:04<03:47, 227.51s/step, phase=rollout]        
+Step 20/20 rollout:   0%|          | 0/64 [00:00<?, ?trajectory/s][A
+Step 20/20 rollout:   2%|▏         | 1/64 [00:17<17:59, 17.13s/trajectory][A
+Step 20/20 rollout:   9%|▉         | 6/64 [01:16<12:10, 12.60s/trajectory][A
+Step 20/20 rollout:  55%|█████▍    | 35/64 [01:44<01:08,  2.35s/trajectory][A
+Step 20/20 rollout:  70%|███████   | 45/64 [02:31<00:58,  3.05s/trajectory][A
+Step 20/20 rollout:  81%|████████▏ | 52/64 [02:53<00:37,  3.09s/trajectory][A
+                                                                           [ATraining:  95%|█████████▌| 19/20 [1:08:58<03:47, 227.51s/step, phase=build datums]Training:  95%|█████████▌| 19/20 [1:08:58<03:47, 227.51s/step, phase=backward]    Training:  95%|█████████▌| 19/20 [1:09:10<03:47, 227.51s/step, phase=optimizer]Training:  95%|█████████▌| 19/20 [1:09:10<03:47, 227.51s/step, phase=checkpoint]Saved state: trio://run_0oesc2266gd2/weights/retool-qwen35-4b-step20-step-20-state
+Saved sampler weights: trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-step-20-weights
+Training: 100%|██████████| 20/20 [1:09:16<00:00, 217.40s/step, phase=checkpoint]Training: 100%|██████████| 20/20 [1:09:16<00:00, 217.40s/step, loss_mean=-0.0003, reward=-0.656, step_s=193.8]                                                                                                              step=20/20 step_time=193.8s loss_mean=-0.0003 reward=-0.656 correct=0.172 code_calls=1.91
+Training: 100%|██████████| 20/20 [1:09:16<00:00, 217.40s/step, loss_mean=-0.0003, reward=-0.656, step_s=193.8]Training: 100%|██████████| 20/20 [1:09:16<00:00, 207.81s/step, loss_mean=-0.0003, reward=-0.656, step_s=193.8]
+Saved state: trio://run_0oesc2266gd2/weights/retool-qwen35-4b-step20-final-state
+Saved sampler weights: trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-final-weights
+swanlab: 🌟 Run `swanlab watch <repo>/swanlog` to
+view SwanLab Experiment Dashboard

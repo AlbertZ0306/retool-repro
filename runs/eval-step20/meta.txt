@@ -1,0 +1,3 @@
+date: 2026-11-30 01:57:16 +0800
+git: 8491755
+cmd: python experiments/retool/eval.py --mode retool --val-n 12 --temperature 1.0 --top-p 0.7 --output experiments/retool/eval-results/aime25-retool-step20.jsonl --model-path trio://run_0oesc2266gd2/sampler_weights/retool-qwen35-4b-step20-final-weights
