@@ -293,3 +293,6 @@ experiments/*/swanlog/
 experiments/*/eval-results/
 runs/*/raw/
 runs/*/pid
+
+# 训练日志入库（上游忽略 *.log）
+!runs/**/train.log
