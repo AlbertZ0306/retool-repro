@@ -35,6 +35,7 @@ stderr（完整 traceback）；超时回超时说明。报错不修饰、原样�
 
 import asyncio
 import os
+import re
 import signal
 import subprocess
 import sys
@@ -65,6 +66,10 @@ _CHILD_ENV_OVERRIDES = {
     "MKL_NUM_THREADS": "1",
     "VECLIB_MAXIMUM_THREADS": "1",
 }
+
+
+# 复现仓库改动：匹配需要从沙箱子进程环境中剔除的变量名
+_SECRET_ENV = re.compile(r"(PYTRIO|SWANLAB|HF_TOKEN|HUGGING|OPENAI|API_KEY|TOKEN|SECRET|PASSWORD)", re.I)
 
 
 @dataclass(frozen=True)
@@ -167,7 +172,10 @@ class LocalPythonSandbox:
         started = time.perf_counter()
         self.stats.calls += 1
         bootstrap = _BOOTSTRAP.format(cpu=int(self.timeout) + 5, code=repr(code))
-        env = {**os.environ, **_CHILD_ENV_OVERRIDES}
+        # 复现仓库改动：子进程不继承密钥类环境变量，HOME 指向临时目录（PyTRIO 凭据在 ~/.pytrio）。
+        env = {k: v for k, v in os.environ.items() if not _SECRET_ENV.search(k)}
+        env.update(_CHILD_ENV_OVERRIDES)
+        env["HOME"] = tempfile.gettempdir()
         with self._semaphore:
             # 输出写入匿名临时文件而不是 PIPE，防止子进程输出洪水撑爆父进程内存。
             with tempfile.TemporaryFile() as stdout_file, tempfile.TemporaryFile() as stderr_file:
