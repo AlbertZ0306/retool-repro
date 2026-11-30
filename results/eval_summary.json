@@ -1,0 +1,56 @@
+{
+ "base": {
+  "average_at_n": 0.25555555555555554,
+  "pass_at_n": 0.4,
+  "format_rate": 0.2777777777777778,
+  "mean_code_calls": 1.6083333333333334,
+  "mean_turns": 2.6083333333333334,
+  "correct_generations": 92.0,
+  "passed_problems": 12.0
+ },
+ "step20": {
+  "average_at_n": 0.34444444444444444,
+  "pass_at_n": 0.6666666666666666,
+  "format_rate": 0.6333333333333333,
+  "mean_code_calls": 1.8944444444444444,
+  "mean_turns": 2.8944444444444444,
+  "correct_generations": 124.0,
+  "passed_problems": 20.0
+ },
+ "step50": {
+  "average_at_n": 0.4222222222222222,
+  "pass_at_n": 0.5666666666666667,
+  "format_rate": 0.5472222222222223,
+  "mean_code_calls": 1.613888888888889,
+  "mean_turns": 2.613888888888889,
+  "correct_generations": 152.0,
+  "passed_problems": 17.0
+ },
+ "step100": {
+  "average_at_n": 0.4305555555555556,
+  "pass_at_n": 0.6333333333333333,
+  "format_rate": 0.6527777777777778,
+  "mean_code_calls": 2.3805555555555555,
+  "mean_turns": 3.3805555555555555,
+  "correct_generations": 155.0,
+  "passed_problems": 19.0
+ },
+ "step150": {
+  "average_at_n": 0.425,
+  "pass_at_n": 0.6666666666666666,
+  "format_rate": 0.5833333333333334,
+  "mean_code_calls": 2.0861111111111112,
+  "mean_turns": 3.0861111111111112,
+  "correct_generations": 153.0,
+  "passed_problems": 20.0
+ },
+ "step200": {
+  "average_at_n": 0.41388888888888886,
+  "pass_at_n": 0.6666666666666666,
+  "format_rate": 0.775,
+  "mean_code_calls": 2.013888888888889,
+  "mean_turns": 3.013888888888889,
+  "correct_generations": 149.0,
+  "passed_problems": 20.0
+ }
+}

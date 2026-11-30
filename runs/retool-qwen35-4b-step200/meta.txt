@@ -1,0 +1,3 @@
+date: 2026-11-30 11:44:21 +0800
+git: c58e888
+cmd: python experiments/retool/train.py --max-steps 200 --save-every 50 --run-name retool-qwen35-4b-step200 --swanlab-mode local

@@ -1,0 +1,30 @@
+2026-11-30 16:40:04,875 | WARNING | modelscope_hub.download | Cannot confirm the cached file is for revision: master
+AIME25 retool:   0%|          | 0/360 [00:00<?, ?trajectory/s]AIME25 retool:   0%|          | 1/360 [00:36<3:39:52, 36.75s/trajectory]AIME25 retool:  14%|█▎        | 49/360 [00:51<04:19,  1.20trajectory/s] AIME25 retool:  15%|█▌        | 55/360 [01:03<05:03,  1.01trajectory/s]AIME25 retool:  16%|█▌        | 58/360 [01:14<06:17,  1.25s/trajectory]                                                                       chunk 1/6: correct=55/60 sandbox={'sandbox/success_rate': 0.9135802469135802, 'sandbox/error_rate': 0.08641975308641975, 'sandbox/timeout_rate': 0.0, 'sandbox/latency': 0.1275282890311684}
+AIME25 retool:  17%|█▋        | 60/360 [01:14<06:15,  1.25s/trajectory]AIME25 retool:  17%|█▋        | 61/360 [01:31<08:59,  1.80s/trajectory]AIME25 retool:  18%|█▊        | 64/360 [02:47<26:07,  5.30s/trajectory]AIME25 retool:  19%|█▉        | 70/360 [04:22<40:39,  8.41s/trajectory]AIME25 retool:  23%|██▎       | 83/360 [05:17<29:29,  6.39s/trajectory]AIME25 retool:  26%|██▌       | 93/360 [06:03<25:45,  5.79s/trajectory]                                                                       chunk 2/6: correct=24/60 sandbox={'sandbox/success_rate': 0.7686274509803922, 'sandbox/error_rate': 0.12549019607843137, 'sandbox/timeout_rate': 0.10588235294117647, 'sandbox/latency': 4.339382062082672}
+AIME25 retool:  33%|███▎      | 120/360 [06:03<23:09,  5.79s/trajectory]AIME25 retool:  34%|███▎      | 121/360 [06:23<11:18,  2.84s/trajectory]AIME25 retool:  34%|███▍      | 122/360 [07:29<18:32,  4.67s/trajectory]AIME25 retool:  36%|███▌      | 130/360 [08:35<21:14,  5.54s/trajectory]AIME25 retool:  39%|███▉      | 140/360 [09:32<20:29,  5.59s/trajectory]AIME25 retool:  41%|████      | 148/360 [10:07<18:37,  5.27s/trajectory]                                                                        chunk 3/6: correct=10/60 sandbox={'sandbox/success_rate': 0.7949886104783599, 'sandbox/error_rate': 0.11389521640091116, 'sandbox/timeout_rate': 0.09111617312072894, 'sandbox/latency': 3.771382009809421}
+AIME25 retool:  50%|█████     | 180/360 [10:07<15:48,  5.27s/trajectory]AIME25 retool:  50%|█████     | 181/360 [10:23<07:07,  2.39s/trajectory]AIME25 retool:  53%|█████▎    | 191/360 [10:53<07:04,  2.51s/trajectory]AIME25 retool:  60%|██████    | 217/360 [11:16<04:18,  1.81s/trajectory]AIME25 retool:  66%|██████▌   | 236/360 [11:25<02:51,  1.38s/trajectory]AIME25 retool:  67%|██████▋   | 240/360 [11:30<02:45,  1.38s/trajectory]                                                                        chunk 4/6: correct=34/60 sandbox={'sandbox/success_rate': 0.8131021194605009, 'sandbox/error_rate': 0.10982658959537572, 'sandbox/timeout_rate': 0.07707129094412331, 'sandbox/latency': 3.2224398783689834}
+AIME25 retool:  67%|██████▋   | 240/360 [11:30<02:45,  1.38s/trajectory]AIME25 retool:  67%|██████▋   | 241/360 [11:48<03:44,  1.88s/trajectory]AIME25 retool:  68%|██████▊   | 243/360 [12:23<06:02,  3.10s/trajectory]AIME25 retool:  74%|███████▍  | 268/360 [13:11<03:40,  2.39s/trajectory]AIME25 retool:  78%|███████▊  | 282/360 [13:25<02:33,  1.96s/trajectory]AIME25 retool:  82%|████████▏ | 294/360 [13:47<02:06,  1.92s/trajectory]                                                                        chunk 5/6: correct=29/60 sandbox={'sandbox/success_rate': 0.8254716981132075, 'sandbox/error_rate': 0.11006289308176101, 'sandbox/timeout_rate': 0.06446540880503145, 'sandbox/latency': 2.8680110704772463}
+AIME25 retool:  83%|████████▎ | 300/360 [13:47<01:55,  1.92s/trajectory]AIME25 retool:  84%|████████▎ | 301/360 [15:47<04:44,  4.82s/trajectory]AIME25 retool:  84%|████████▍ | 302/360 [17:27<08:04,  8.35s/trajectory]AIME25 retool:  85%|████████▌ | 307/360 [19:03<09:23, 10.64s/trajectory]AIME25 retool:  87%|████████▋ | 313/360 [20:19<08:44, 11.16s/trajectory]                                                                        chunk 6/6: correct=3/60 sandbox={'sandbox/success_rate': 0.7759626604434072, 'sandbox/error_rate': 0.13418903150525088, 'sandbox/timeout_rate': 0.08984830805134189, 'sandbox/latency': 5.701802723972038}
+AIME25 retool: 100%|██████████| 360/360 [20:19<00:00, 11.16s/trajectory]AIME25 retool: 100%|██████████| 360/360 [20:19<00:00,  3.39s/trajectory]
+AIME25 [retool] Average@12: 43.06% | Pass@12: 63.33% | Format: 65.28% | CodeCalls: 2.38
+{
+  "type": "summary",
+  "dataset": "yentinglin/aime_2025",
+  "mode": "retool",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "model_path": "trio://run_s490gjunaper/sampler_weights/retool-qwen35-4b-step200-step-100-weights",
+  "temperature": 1.0,
+  "top_p": 0.7,
+  "top_k": -1,
+  "val_n": 12,
+  "problems": 30,
+  "generations": 360,
+  "average_at_n": 0.4305555555555556,
+  "pass_at_n": 0.6333333333333333,
+  "format_rate": 0.6527777777777778,
+  "mean_code_calls": 2.3805555555555555,
+  "mean_turns": 3.3805555555555555,
+  "correct_generations": 155,
+  "passed_problems": 19
+}
+Results: experiments/retool/eval-results/aime25-retool-step100.jsonl
